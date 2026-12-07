@@ -1,6 +1,5 @@
 # 💫 About Me:
 # Hello, World! I'm Pandu 👋
-<br>
 A Mobile developer who loves building apps with **smooth animations** and **solid performance**. To me, a great app isn't just functional, it should also feel fast and enjoyable to use.
 <br><br>
 
