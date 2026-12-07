@@ -23,7 +23,8 @@ I'm building an **itinerary app** for trip planning that also helps organize tra
 Open to discussions, collaborations, or just swapping ideas about mobile development.
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maouzal-pandu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maozalpandu123@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maouzal-pandu) 
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=maozalpandu123@gmail.com)
 
 # 💻 Tech Stack
 ### 🧑‍💻 Programming Languages
