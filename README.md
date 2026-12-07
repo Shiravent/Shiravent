@@ -12,10 +12,11 @@ I'm building an **itinerary app** for trip planning that also helps organize tra
 - App performance optimization (rendering, memory usage, load time)
 <br><br>
 
-## 🛠️ Tech Stack <br>
-**Mobile:** Flutter, React Native <br>
-**Frontend:** NextJS
-**Backend:** Laravel, Flask, CodeIgniter, NestJS
+## 🛠️ Core Stack <br>
+**Mobile:** Flutter (Dart), React Native (Expo) <br>
+**Frontend:** Next.js, Tailwind CSS <br>
+**Backend:** Laravel, Flask, FastAPI, CodeIgniter, NestJS, Node.js <br>
+**Database:** MySQL, MariaDB, MongoDB, SQLite, Firebase
 <br><br>
 
 ## 📫 Let's Connect <br>
