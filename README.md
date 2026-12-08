@@ -1,10 +1,10 @@
 # 💫 About Me:
 # Hello, World! I'm Pandu 👋
-A Mobile developer and Frontend developer who loves building apps with **smooth animations** and **solid performance**. To me, a great app isn't just functional, it should also feel fast and enjoyable to use. 
+A Mobile and Frontend developer who loves building apps with **smooth animations** and **solid performance**. To me, a great app isn't just functional, it should also feel fast and enjoyable to use. 
 <br><br>
 
 ## 🚀 Currently Working On <br>
-I'm building an **itinerary app** called Momento for trip planning that also helps organize travel photos neatly, so all your plans and memories live in one place.
+I'm building an cross-platform **itinerary app** called Momento for trip planning that also helps organize travel photos neatly, so all your plans and memories live in one place. Built with **Flutter** and **Firebase**.
 <br><br>
 
 ## 🎯 Currently Exploring <br>
